@@ -1,4 +1,4 @@
-# FEATURE LIST
+# FEATURES LIST
 
 ## 1. USERS
 
