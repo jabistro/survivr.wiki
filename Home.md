@@ -1,5 +1,5 @@
 Welcome to the survivr wiki!
 
-[Feature List](./Feature-List)
+[Features List](./Features-List)
 
 [Database Schema](./Database-Schema)
