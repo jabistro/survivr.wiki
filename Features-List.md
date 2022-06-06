@@ -21,3 +21,6 @@
 * Logged in users are able to make comments on images.
 * Logged in users are able to edit their comments.
 * Logged in users are able to delete their comments.
+
+## 5. HIDDEN IMMUNITY IDOL
+* There is a hidden immunity idol somewhere on the site [👀](https://emojis.wiki/eyes/)
